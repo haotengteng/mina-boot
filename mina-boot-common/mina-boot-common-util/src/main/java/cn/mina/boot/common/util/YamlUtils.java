@@ -16,7 +16,7 @@ public class YamlUtils {
         options.setCanonical(false);
         options.setDefaultScalarStyle(DumperOptions.ScalarStyle.PLAIN);
         options.setIndent(2);
-        Representer representer = new Representer();
+        Representer representer = new Representer(options);
         representer.getPropertyUtils().setSkipMissingProperties(true);
         yaml = new Yaml(representer, options);
     }

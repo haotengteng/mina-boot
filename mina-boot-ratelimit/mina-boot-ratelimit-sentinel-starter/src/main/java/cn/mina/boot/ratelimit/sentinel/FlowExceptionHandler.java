@@ -1,7 +1,7 @@
 package cn.mina.boot.ratelimit.sentinel;
 
-import javax.servlet.http.HttpServletRequest;
-import javax.servlet.http.HttpServletResponse;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
 
 /**
  * sentinel 限流处理接口
