@@ -10,7 +10,7 @@ public class MinaApplication {
 
     public static ConfigurableApplicationContext run(Class<?> primarySource, String[] args) {
         ConfigurableApplicationContext applicationContext = SpringApplication.run(primarySource, args);
-        logger.info("Mina project start succeeded !!!");
+        logger.info("Mina project start succeeded !");
         return applicationContext;
     }
 }
