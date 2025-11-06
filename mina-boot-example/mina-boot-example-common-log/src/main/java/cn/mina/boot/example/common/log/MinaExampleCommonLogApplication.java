@@ -17,8 +17,8 @@ import java.util.concurrent.TimeUnit;
 public class MinaExampleCommonLogApplication implements CommandLineRunner {
 
     private static final Logger logger = LoggerFactory.getLogger(MinaExampleCommonLogApplication.class);
-    @Autowired
-    private MinaBootContext minaBootContext;
+//    @Autowired
+//    private MinaBootContext minaBootContext;
 
     public static void main(String[] args) throws InterruptedException, IOException {
         MinaApplication.run(MinaExampleCommonLogApplication.class, args);
@@ -32,8 +32,8 @@ public class MinaExampleCommonLogApplication implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-        logger.info(minaBootContext.getApplicationContext().getClassLoader().toString());
-        logger.info(minaBootContext.getEnvironment().getProperty("server.port"));
+//        logger.info(minaBootContext.getApplicationContext().getClassLoader().toString());
+//        logger.info(minaBootContext.getEnvironment().getProperty("server.port"));
     }
 
 
